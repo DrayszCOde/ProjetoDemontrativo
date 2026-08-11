@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#111827" />
+    <title>Top Tech Acessórios | Sua loja de tecnologia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="loader-stage">
+        <div class="vector-device" aria-label="Celular 3D em carregamento">
+          <svg class="device-face device-front" viewBox="0 0 180 360" role="img" aria-label="Tela do celular">
+            <defs><linearGradient id="frame" x1="0" x2="1"><stop stop-color="#edf0f4"/><stop offset=".35" stop-color="#68717e"/><stop offset=".64" stop-color="#f9fafc"/><stop offset="1" stop-color="#747d8b"/></linearGradient><linearGradient id="display" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070d15"/><stop offset=".5" stop-color="#283a55"/><stop offset="1" stop-color="#05070a"/></linearGradient><linearGradient id="shine" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".27"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+            <rect x="2" y="2" width="176" height="356" rx="31" fill="url(#frame)"/><rect x="8" y="8" width="164" height="344" rx="26" fill="url(#display)"/><path d="M-8 54 L47 0 L139 0 L19 345 L-8 345Z" fill="url(#shine)" opacity=".72"/><rect x="66" y="16" width="48" height="14" rx="8" fill="#010204"/><circle cx="105" cy="23" r="2.4" fill="#253a4e"/><rect x="63" y="324" width="54" height="4" rx="2" fill="#fff" opacity=".55"/>
+          </svg>
+          <svg class="device-face device-back" viewBox="0 0 180 360" role="img" aria-label="Traseira do celular">
+            <defs><linearGradient id="backMetal" x1="0" x2="1"><stop stop-color="#e8ebef"/><stop offset=".42" stop-color="#858d99"/><stop offset=".7" stop-color="#f4f5f6"/><stop offset="1" stop-color="#707985"/></linearGradient><radialGradient id="lens" cx="35%" cy="28%"><stop stop-color="#b9e4ff" offset="0"/><stop stop-color="#355d81" offset=".14"/><stop stop-color="#05080f" offset=".48"/><stop stop-color="#5e7181" offset=".55"/><stop stop-color="#090c11" offset=".7"/></radialGradient></defs>
+            <rect x="2" y="2" width="176" height="356" rx="31" fill="url(#backMetal)"/><rect x="17" y="18" width="75" height="75" rx="21" fill="#a8afba" stroke="#f7f8fa" stroke-width="2"/><circle cx="42" cy="43" r="18" fill="url(#lens)" stroke="#3a424d" stroke-width="3"/><circle cx="67" cy="43" r="18" fill="url(#lens)" stroke="#3a424d" stroke-width="3"/><circle cx="42" cy="68" r="18" fill="url(#lens)" stroke="#3a424d" stroke-width="3"/><circle cx="69" cy="69" r="5" fill="#fff5bd"/><text x="90" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#555d68">TOP TECH</text>
+          </svg>
+          <i class="device-edge edge-a"></i><i class="device-edge edge-b"></i>
+        </div>
+        <div class="phone-shadow"></div>
+      </div>
+    </div>
+    <div class="announcement">Loja física e atendimento pelo WhatsApp <span>•</span> Retire seu pedido na loja</div>
+    <header class="header">
+      <a class="logo logo-top-tech" href="#inicio" aria-label="Top Tech Acessórios"><span class="brand-top">TOP</span><span class="brand-tech">TECH</span><small>ACESSÓRIOS</small></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav-tab active" data-store-tab="celulares">Celulares</button>
+        <button class="nav-tab" data-store-tab="acessorios">Acessórios</button>
+        <button class="nav-tab" data-store-tab="ofertas">Ofertas</button>
+      </nav>
+      <button class="cart-button" id="open-cart" aria-label="Abrir carrinho">
+        <span class="bag">🛍</span><span class="cart-label">Carrinho</span><b id="cart-count">0</b>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy reveal-left">
+          <p class="eyebrow">TOP TECH ACESSÓRIOS • LOJA FÍSICA</p>
+          <h1>Tudo para o seu <em>celular.</em></h1>
+          <p class="hero-text">Celulares, acessórios e atendimento presencial para você sair da loja com a melhor escolha.</p>
+          <div class="hero-actions"><a class="button primary" href="#celulares">Ver produtos <span>→</span></a><a class="button ghost" href="#ofertas">Ofertas da semana</a></div>
+          <div class="hero-points"><span>✓ Retire na loja hoje</span><span>✓ Atendimento especializado</span></div>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="hero-badge">Novo<br/><strong>iPhone 16</strong></div>
+          <div class="phone-orb orb-one"></div><div class="phone-orb orb-two"></div>
+          <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=90" alt="Smartphone moderno em destaque" />
+          <div class="floating-card"><span>★ 4.9</span><small>+ de 2 mil clientes</small></div>
+        </div>
+      </section>
+
+      <section class="categories" id="acessorios">
+        <a href="#celulares" class="category category-dark"><span class="category-icon">◈</span><div><strong>Celulares</strong><small>Confira todos os modelos</small></div><b>→</b></a>
+        <a href="#celulares" class="category" data-filter="capinha"><span class="category-icon">◌</span><div><strong>Acessórios</strong><small>Capinhas, películas e mais</small></div><b>→</b></a>
+        <a href="#ofertas" class="category category-yellow"><span class="category-icon">%</span><div><strong>Ofertas</strong><small>Preços especiais da semana</small></div><b>→</b></a>
+      </section>
+
+      <section class="catalog" id="celulares">
+        <div class="section-heading"><div><p class="eyebrow" id="catalog-kicker">ESCOLHA O SEU</p><h2 id="catalog-title">Celulares em destaque</h2></div><button class="see-all" data-filter="all">Ver todos <span>→</span></button></div>
+        <div class="filters" role="tablist" aria-label="Categorias de produtos"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="iphone">iPhone</button><button class="filter" data-filter="samsung">Samsung</button><button class="filter" data-filter="motorola">Motorola</button><button class="filter" data-filter="capinha">Capinhas</button><button class="filter" data-filter="pelicula">Películas</button><button class="filter" data-filter="fone">Fones</button><button class="filter" data-filter="carregador">Carregadores</button><button class="filter" data-filter="powerbank">Power bank</button><button class="filter" data-filter="cabo">Cabos</button><button class="filter" data-filter="caixa">Caixas de som</button><button class="filter" data-filter="suporte">Suportes</button></div>
+        <div class="products" id="products"></div>
+      </section>
+
+      <section class="offer" id="ofertas"><div class="offer-copy"><p class="eyebrow">OFERTA RELÂMPAGO ⚡</p><h2>Até <span>30% OFF</span><br />em acessórios.</h2><p>Proteção e som de qualidade para acompanhar o seu novo celular.</p><button class="button primary" data-filter="capinha">Ver acessórios <span>→</span></button></div><div class="offer-items"><div>⌁<small>Capinhas</small></div><div>◉<small>Fones</small></div><div>◇<small>Películas</small></div></div></section>
+
+      <section class="benefits"><div><span>◷</span><strong>Retire na loja</strong><small>Compre online e retire hoje</small></div><div><span>◈</span><strong>Produtos originais</strong><small>Com nota fiscal</small></div><div><span>◌</span><strong>Compra segura</strong><small>Seus dados protegidos</small></div><div><span>◉</span><strong>Atendimento presencial</strong><small>Também pelo WhatsApp</small></div></section>
+    </main>
+
+    <footer><a class="logo logo-top-tech" href="#inicio" aria-label="Top Tech Acessórios"><span class="brand-top">TOP</span><span class="brand-tech">TECH</span><small>ACESSÓRIOS</small></a><p>© 2026 Top Tech Acessórios. Sua loja física de tecnologia.</p><div class="footer-contacts"><a href="https://wa.me/5513996885813" target="_blank" rel="noreferrer">WhatsApp: (13) 99688-5813 ↗</a><a href="https://wa.me/5511934987257" target="_blank" rel="noreferrer">WhatsApp: (11) 93498-7257 ↗</a></div></footer>
+
+    <aside class="cart-panel" id="cart-panel" aria-label="Carrinho de compras" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">SEU PEDIDO</p><h2>Carrinho <span id="cart-title-count">(0)</span></h2></div><button class="close" id="close-cart" aria-label="Fechar carrinho">×</button></div><div class="cart-items" id="cart-items"><div class="empty"><span>🛍</span><h3>Seu carrinho está vazio</h3><p>Adicione seus produtos favoritos para fazer seu pedido.</p></div></div><div class="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div><button class="whatsapp" id="checkout" disabled>Finalizar pelo WhatsApp <span>↗</span></button><small>Você será direcionado para nosso atendimento.</small></div></aside><div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast">Produto adicionado ao carrinho ✓</div>
+    <script src="script.js"></script>
+  </body>
+</html>
